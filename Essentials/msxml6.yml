@@ -21,24 +21,34 @@ Steps:
   file_name: msxml6.dll.86F857F6_A743_463D_B2FE_98CB5F727E09
   dest: win32
   rename: msxml6.dll
+  for:
+    - win32
+    - win64
 
 - action: get_from_cab
   source: msxml6/msxml6.msi
   file_name: msxml6r.dll.86F857F6_A743_463D_B2FE_98CB5F727E09
   dest: win32
   rename: msxml6r.dll
+  for:
+    - win32
+    - win64
 
 - action: get_from_cab
   source: msxml6/msxml6.msi
   file_name: msxml6.dll.1ECC0691_D2EB_4A33_9CBF_5487E5CB17DB
   dest: win64
   rename: msxml6.dll
+  for:
+    - win64
 
 - action: get_from_cab
   source: msxml6/msxml6.msi
   file_name: msxml6r.dll.1ECC0691_D2EB_4A33_9CBF_5487E5CB17DB
   dest: win64
   rename: msxml6r.dll
+  for:
+    - win64
 
 - action: override_dll
   dll: msxml6,msxml6r
