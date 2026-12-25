@@ -5,6 +5,9 @@ License: WineHQ
 License_url: https://wiki.winehq.org/Gecko
 Dependencies: []
 Uninstaller: Wine Gecko (32-bit)
+Uninstallers:
+- Wine Gecko (32-bit)
+- Wine Gecko (64-bit)
 Steps:
 - action: install_msi
   file_name: wine_gecko-2.47.4-x86.msi
