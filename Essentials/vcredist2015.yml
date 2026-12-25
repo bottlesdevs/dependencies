@@ -5,6 +5,9 @@ License: Microsoft EULA
 License_url: https://www.microsoft.com/web/webpi/eula/net_library_eula_enu.htm
 Dependencies: []
 Uninstaller: Microsoft Visual C++ 2015 Redistributable (x86) - 14.0.23026
+Uninstallers:
+- Microsoft Visual C++ 2015 Redistributable (x86) - 14.0.23026
+- Microsoft Visual C++ 2015 Redistributable (x64) - 14.0.23026
 Steps:
 - action: install_exe
   file_name: VC_redist.x86.exe

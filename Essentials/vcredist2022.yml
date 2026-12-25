@@ -5,6 +5,9 @@ License: Microsoft EULA
 License_url: https://www.microsoft.com/web/webpi/eula/net_library_eula_enu.htm
 Dependencies: []
 Uninstaller: Microsoft Visual C++ 2015-2022 Redistributable (x86) - 14.44.35211
+Uninstallers:
+- Microsoft Visual C++ 2015-2022 Redistributable (x86) - 14.44.35211
+- Microsoft Visual C++ 2015-2022 Redistributable (x64) - 14.44.35211
 Steps:
   - action: install_exe
     file_name: VC_redist.x86.exe

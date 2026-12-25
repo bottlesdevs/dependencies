@@ -5,6 +5,9 @@ License: Microsoft EULA
 License_url: https://www.microsoft.com/web/webpi/eula/net_library_eula_enu.htm
 Dependencies: []
 Uninstaller: Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030
+Uninstallers:
+- Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030
+- Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030
 Steps:
 - action: install_exe
   file_name: vcredist_x86.exe
