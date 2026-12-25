@@ -3,6 +3,7 @@ Description: Microsoft .NET Framework 4.8.1
 Provider: Microsoft
 License: Microsoft EULA
 License_url: https://www.microsoft.com/web/webpi/eula/net_library_eula_enu.htm
+Uninstaller: Microsoft .NET Framework 4.8.1
 Conflicts:
   - mono
 Steps:
